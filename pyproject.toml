@@ -1,0 +1,13 @@
+[project]
+name = "nb2pdf-agent"
+version = "0.1.0"
+description = "Convert Jupyter Notebook (.ipynb) files into professional PDF reports"
+readme = "README.md"
+requires-python = ">=3.11.14"
+dependencies = [
+    "reportlab>=4.4.10",
+    "pygments>=2.19.2",
+]
+
+[project.scripts]
+nb2pdf = "nb2pdf_agent:main"
